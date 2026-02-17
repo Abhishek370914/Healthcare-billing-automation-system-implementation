@@ -1,0 +1,19 @@
+
+    EXPLANATION OF BENEFITS
+    
+    Claim Number: CLM-2024-001234
+    Patient Name: John Smith
+    Service Date: 01/15/2024
+    
+    Provider: ABC Medical Center
+    
+    Billed Amount: ,000.00
+    Paid Amount: ,500.00
+    Patient Responsibility: .00
+    
+    Adjustment Code: CO-45
+    Denial Reason: Charges exceed fee schedule
+    
+    Insurance: Blue Cross Blue Shield
+    Policy Number: BCBS-123456
+    

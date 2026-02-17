@@ -1,0 +1,52 @@
+2026-02-17 20:01:49 | INFO     | __main__:main - === Healthcare Billing AI Automation Agent ===
+2026-02-17 20:02:08 | INFO     | __main__:main - 
+--- Example 1: Processing EOB Document ---
+2026-02-17 20:02:08 | INFO     | src.agents.billing_automation_agent:process_eob_document - Starting EOB processing: data\raw\sample_eob.txt
+2026-02-17 20:02:08 | INFO     | src.agents.billing_automation_agent:process_eob_document - Document parsed successfully
+2026-02-17 20:02:08 | INFO     | src.rules_engine.billing_rules:validate_claim - Validation complete for claim None: 0 flags
+2026-02-17 20:02:08 | INFO     | src.agents.billing_automation_agent:process_eob_document - Rules validation complete: 0 flags
+2026-02-17 20:02:10 | ERROR    | src.agents.llm_agent:analyze_claim - LLM analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*****************xxxx. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-17 20:02:10 | INFO     | src.agents.billing_automation_agent:process_eob_document - LLM analysis complete
+2026-02-17 20:02:10 | INFO     | src.agents.billing_automation_agent:process_eob_document - EOB processing complete: 1
+2026-02-17 20:02:10 | INFO     | __main__:main - 
+--- Example 2: Processing Claim Lifecycle ---
+2026-02-17 20:02:10 | INFO     | src.agents.billing_automation_agent:process_claim_lifecycle - Processing claim lifecycle: CLM-2024-001235
+2026-02-17 20:02:10 | ERROR    | __main__:<module> - Fatal error: (builtins.TypeError) Object of type datetime is not JSON serializable
+[SQL: INSERT INTO claims (claim_number, patient_name, provider_name, service_date, billed_amount, paid_amount, denial_reason, status, created_at, updated_at, extra_data) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: [{'service_date': datetime.datetime(2024, 2, 1, 0, 0), 'status': 'approved', 'patient_name': 'Jane Doe', 'claim_number': 'CLM-2024-001235', 'paid_amoun ... (246 characters truncated) ... 'procedure_codes': ['99213', '80053'], 'diagnosis_codes': ['E11.9']}, 'billed_amount': 8500.0, 'provider_name': 'XYZ Hospital', 'denial_reason': None}]]
+2026-02-17 20:05:58 | INFO     | __main__:main - === Healthcare Billing AI Automation Agent ===
+2026-02-17 20:06:06 | INFO     | __main__:main - 
+--- Example 1: Processing EOB Document ---
+2026-02-17 20:06:06 | INFO     | src.agents.billing_automation_agent:process_eob_document - Starting EOB processing: data\raw\sample_eob.txt
+2026-02-17 20:06:06 | INFO     | src.agents.billing_automation_agent:process_eob_document - Document parsed successfully
+2026-02-17 20:06:06 | INFO     | src.rules_engine.billing_rules:validate_claim - Validation complete for claim None: 0 flags
+2026-02-17 20:06:06 | INFO     | src.agents.billing_automation_agent:process_eob_document - Rules validation complete: 0 flags
+2026-02-17 20:06:07 | ERROR    | src.agents.llm_agent:analyze_claim - LLM analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-*****************xxxx. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-17 20:06:07 | INFO     | src.agents.billing_automation_agent:process_eob_document - LLM analysis complete
+2026-02-17 20:06:07 | INFO     | src.agents.billing_automation_agent:process_eob_document - EOB processing complete: 2
+2026-02-17 20:06:07 | INFO     | __main__:main - 
+--- Example 2: Processing Claim Lifecycle ---
+2026-02-17 20:06:07 | INFO     | src.agents.billing_automation_agent:process_claim_lifecycle - Processing claim lifecycle: CLM-2024-001235
+2026-02-17 20:06:08 | INFO     | __main__:main - 
+--- Example 3: Generating Denial Insights ---
+2026-02-17 20:06:08 | INFO     | src.agents.billing_automation_agent:generate_denial_insights - Generated denial insights: 0 denials analyzed
+2026-02-17 20:06:08 | INFO     | __main__:main - 
+=== Processing Complete ===
+2026-02-17 20:10:43 | INFO     | __main__:main - === Healthcare Billing AI Automation Agent ===
+2026-02-17 20:10:50 | INFO     | __main__:main - 
+--- Example 1: Processing EOB Document ---
+2026-02-17 20:10:50 | INFO     | src.agents.billing_automation_agent:process_eob_document - Starting EOB processing: data\raw\sample_eob.txt
+2026-02-17 20:10:50 | INFO     | src.agents.billing_automation_agent:process_eob_document - Document parsed successfully
+2026-02-17 20:10:50 | INFO     | src.rules_engine.billing_rules:validate_claim - Validation complete for claim None: 0 flags
+2026-02-17 20:10:50 | INFO     | src.agents.billing_automation_agent:process_eob_document - Rules validation complete: 0 flags
+2026-02-17 20:10:51 | ERROR    | src.agents.llm_agent:analyze_claim - LLM analysis failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-https***************************keys. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-02-17 20:10:51 | INFO     | src.agents.billing_automation_agent:process_eob_document - LLM analysis complete
+2026-02-17 20:10:52 | INFO     | src.agents.billing_automation_agent:process_eob_document - EOB processing complete: 3
+2026-02-17 20:10:52 | INFO     | __main__:main - 
+--- Example 2: Processing Claim Lifecycle ---
+2026-02-17 20:10:52 | INFO     | src.agents.billing_automation_agent:process_claim_lifecycle - Processing claim lifecycle: CLM-2024-001235
+2026-02-17 20:10:52 | INFO     | __main__:main - 
+--- Example 3: Generating Denial Insights ---
+2026-02-17 20:10:52 | INFO     | src.agents.billing_automation_agent:generate_denial_insights - Generated denial insights: 0 denials analyzed
+2026-02-17 20:10:52 | INFO     | __main__:main - 
+=== Processing Complete ===
